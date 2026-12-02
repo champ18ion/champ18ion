@@ -5,7 +5,7 @@
     "deletions": 42
   },
   "champ18ion/champ18ion": {
-    "commit_count": 282,
+    "commit_count": 283,
     "additions": 1005,
     "deletions": 226
   },
@@ -397,6 +397,16 @@
   "champ18ion/Doppels-v2": {
     "commit_count": 57,
     "additions": 0,
+    "deletions": 0
+  },
+  "champ18ion/gomlumon": {
+    "commit_count": 20,
+    "additions": 121617,
+    "deletions": 2196
+  },
+  "champ18ion/jaavi": {
+    "commit_count": 1,
+    "additions": 9812,
     "deletions": 0
   }
 }
